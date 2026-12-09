@@ -9,4 +9,4 @@
 
 ---
 
-📫 Bana [hasanturan.com](https://hasanturan.com) üzerinden ulaşabilirsiniz.
+📫 **İletişim:** [bilgi@hasanturan.com](mailto:bilgi@hasanturan.com) · [hasanturan.com](https://hasanturan.com)
